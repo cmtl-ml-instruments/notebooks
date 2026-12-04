@@ -46,8 +46,3 @@ the breadboard is essentially the same.
 
 **What I'd do differently:**  
 I would plan out what parts I forsee needing in advance so that we dont run into bottlenecks regarding hardware.
-
-
-## Meeting notes  
-
-Anything from class worth keeping.  
