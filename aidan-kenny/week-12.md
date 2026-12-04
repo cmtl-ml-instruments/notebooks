@@ -19,32 +19,34 @@ My goal this week was to meet with my group and assemble and flash the finalized
 What you actually did. Link everything you used — papers, videos, repositories,
 documentation, parts. If you used an AI assistant at any point, say so and say
 what you asked it. That is information, not a confession.
+After checking both the HIVE and invention studio I was unable to find any heat inserts, so we went with the backup
+plan of using an adhesive breadboard. We ran into the issue of having the wrong polarity batteries, so when we first plugged in
+the gutterball it started smoking. We eventually got the input cables switched to fit the port, and so we had an effective battery. 
+I attatched the breadboard and the components and everything fit well and was secure in the casing.
 
 
 ## Results  
 
 What came of it. Include the things that did not work; a negative result you
-can describe is worth more than a success you cannot explain.  
+can describe is worth more than a success you cannot explain.
+The result was a functioning instrument. Connor and Mohan encountered some small issues on the software side when trying to update the 
+volume settings, but besides that our instrument is functional.
 
 ---
 
 ## Reflection  
 
-**What worked:**  
+**What worked:**
+Assembling and attatching the components to the gutterball.
 
 
 **What didn't:**  
-
+Aquiring heat inserts, which is unfortunate because they would have given the instrument a more finalized look, but at the end of the day
+the breadboard is essentially the same.
 
 **What I'd do differently:**  
+I would plan out what parts I forsee needing in advance so that we dont run into bottlenecks regarding hardware.
 
-
-## Next week  
-
-Two or three specific things, each with a date.  
-
-- [ ]
-- [ ]
 
 ## Meeting notes  
 
