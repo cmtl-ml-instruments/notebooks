@@ -31,6 +31,8 @@ can describe is worth more than a success you cannot explain.
 
 I finished the README. I learned a lot about how to format a markdown file, and I also was able to make much better sense of some of the complicated pieces of my code. When my group met up, we eventually got everything working, though we had some struggles with the batteries, and it was difficult integrating Mohan's code with mine. Both batteries I got had the wrong polarity, so we had to switch the wires, which took some time. And then Mohan and I spent like 2 hours just trying to figure out how to integrate our code, which should have been very easy. We eventually figured everything out though. To see the readme and my slightly cleaned up version of the code, I pushed it to a branch called "connors-files". Everything is in the firmware folder.
 
+You can find my README here: https://github.com/cmtl-ml-instruments/instruments/blob/main/group-2/ESP32-code/firmware/IrisInstrument/README.md
+
 ---
 
 ## Reflection
